@@ -1,0 +1,38 @@
+{
+  "schema": 2,
+  "generated_at": "2026-12-28T12:53:02.961Z",
+  "from": "stations.csv.gz",
+  "csv_rows": 71645,
+  "csv_columns": 30,
+  "web_fields": [
+    "name",
+    "url_resolved",
+    "cc",
+    "country",
+    "lang",
+    "tags",
+    "votes",
+    "bitrate",
+    "codec",
+    "hls",
+    "lat",
+    "lon"
+  ],
+  "web_rows": 70409,
+  "dropped_not_playable": 1236,
+  "dict_sizes": {
+    "cc": 232,
+    "country": 230,
+    "lang": 1352,
+    "codec": 11,
+    "tags": 11203
+  },
+  "uncompressed_bytes": 8073107,
+  "gz_bytes": 2290804,
+  "sha256_gz": "2e878a1450b5b9ccd6d0765e97ad901f8d2394774c3e7885a679c5cc681ff68b",
+  "ids_rows": 70409,
+  "ids_gz_bytes": 1383070,
+  "ids_sha256_gz": "f9a6d97211bdc7337a8d4bcc82d84fe3754ad7f8d87175237ecde28489727513",
+  "snapshot_fetched_at": "2026-12-28T12:53:00.164Z",
+  "snapshot_rows_written": 71645
+}
